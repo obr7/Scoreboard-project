@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    background-color: #0369A1;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+h3{
+    margin: 10px;
+    font-size: 35px;
+    font-weight: bold;
+    color: white;
+}
+
+h1 {
+    font-family: 'DSEG7Classic-Regular', monospace;
+    font-size: 70px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px auto 20px auto;
+    
+    background-color: #0EA5E9;
+    text-align: center;
+    border-radius: 5px;
+    width: 150px;
+    height: 115px;
+}
+
+button {
+    font-family: 'DSEG7Classic-Regular', monospace;
+    background-color: #0369A1;
+    color: white;
+    border: #0EA5E9 2px solid;
+    border-radius: 3px;
+}
